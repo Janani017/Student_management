@@ -5,3 +5,4 @@ Flask-Cors==3.0.10
 MarkupSafe==2.0.1
 reactpy[flask]==1.0.2
 SQLAlchemy==1.4.46
+gunicorn==23.0.0
